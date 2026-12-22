@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Zapret
+Name[ru]=Zapret
+Comment=Управление сервисом и настройками zapret
+Exec=@APPDIR@/zapret-control
+Icon=@APPDIR@/zapret.png
+Terminal=false
+Categories=Network;Utility;
+Keywords=zapret;Discord;YouTube;firewall;
