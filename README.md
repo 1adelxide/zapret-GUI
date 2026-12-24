@@ -17,6 +17,8 @@
 - Стратегии .bat из custom-strategies или general*.bat и discord*.bat из zapret-latest. Имена с пробелами и скобками поддерживаются.
 - Для управления службой — системный unit с zapret в имени, WorkingDirectory в папке установки и запуском service.sh daemon. Стандартное имя — zapret_discord_youtube.service. Другие схемы, включая обычный /opt/zapret с файлом config, не поддерживаются.
 
+**Рекомендуется установить дополнительно шрифт Pixelated Times New Roman, который используется в заголовках интерфейса.**
+
 ## Установка
 
 Из распакованной папки проекта, **без sudo**:
