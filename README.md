@@ -6,7 +6,13 @@
 - Сохранение с резервной копией рядом с conf.env.
 - Автопоиск и ручной выбор папки через F2.
 
+
+
+
 <img width="900" height="554" alt="изображение" src="https://github.com/user-attachments/assets/816093db-0b1f-4974-a430-549a07c3e9cc" />
+
+
+
 
 
 ## Совместимость
